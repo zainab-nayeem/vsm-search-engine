@@ -1,0 +1,97 @@
+[
+  {
+    "id": "DOC001",
+    "title": "Introduction to Machine Learning",
+    "content": "Machine learning is a branch of artificial intelligence that enables computers to learn from data without being explicitly programmed. It uses algorithms to identify patterns in large datasets and make predictions or decisions. Common techniques include supervised learning, unsupervised learning, and reinforcement learning. Applications span image recognition, natural language processing, recommendation systems, and fraud detection."
+  },
+  {
+    "id": "DOC002",
+    "title": "Deep Learning and Neural Networks",
+    "content": "Deep learning is a subset of machine learning that uses multi-layered neural networks to model complex patterns in data. Inspired by the human brain, these networks consist of layers of interconnected nodes called neurons. Deep learning has achieved breakthrough results in computer vision, speech recognition, and language translation. Popular frameworks include TensorFlow, PyTorch, and Keras."
+  },
+  {
+    "id": "DOC003",
+    "title": "Natural Language Processing Overview",
+    "content": "Natural language processing is a field of artificial intelligence focused on enabling computers to understand, interpret, and generate human language. Key tasks include sentiment analysis, machine translation, named entity recognition, text summarization, and question answering. Transformer-based models like BERT and GPT have revolutionized NLP performance across many benchmarks."
+  },
+  {
+    "id": "DOC004",
+    "title": "Information Retrieval and Search Engines",
+    "content": "Information retrieval is the process of finding relevant documents from a large collection based on a user query. Modern search engines use inverted indexes, ranking algorithms like TF-IDF and BM25, and machine learning models to deliver accurate results. The Vector Space Model represents documents as high-dimensional vectors and measures relevance using cosine similarity between query and document vectors."
+  },
+  {
+    "id": "DOC005",
+    "title": "Big Data and Apache Spark",
+    "content": "Big data refers to extremely large datasets that exceed the processing capabilities of traditional database tools. Apache Spark is an open-source distributed computing framework designed to process big data quickly using in-memory computation. It supports SQL queries, machine learning pipelines, graph processing, and real-time streaming. Spark is widely used in data engineering, analytics, and AI model training."
+  },
+  {
+    "id": "DOC006",
+    "title": "Python Programming Language",
+    "content": "Python is a high-level general-purpose programming language known for its readability and simplicity. It supports multiple programming paradigms including procedural, object-oriented, and functional styles. Python is the dominant language for data science, machine learning, web development, and automation. Its rich ecosystem of libraries such as NumPy, Pandas, scikit-learn, and Django makes it extremely versatile."
+  },
+  {
+    "id": "DOC007",
+    "title": "Database Management Systems",
+    "content": "A database management system is software that stores retrieves and manages data in a structured way. Relational databases like PostgreSQL and MySQL use SQL for querying structured data. NoSQL databases like MongoDB Cassandra and Redis handle unstructured or large-scale distributed data. Modern applications often use a combination of relational and NoSQL databases depending on the use case."
+  },
+  {
+    "id": "DOC008",
+    "title": "Cloud Computing and AWS",
+    "content": "Cloud computing delivers IT resources such as servers storage databases and software over the internet on a pay-as-you-go basis. Amazon Web Services is the leading cloud platform offering over 200 services including EC2 virtual machines S3 object storage Lambda serverless computing and SageMaker for machine learning. Cloud adoption reduces capital expenditure and enables rapid scaling."
+  },
+  {
+    "id": "DOC009",
+    "title": "Cybersecurity Fundamentals",
+    "content": "Cybersecurity involves protecting computer systems networks and data from digital attacks unauthorized access and damage. Core concepts include encryption firewalls intrusion detection systems authentication and vulnerability management. Common threats include phishing ransomware SQL injection and denial of service attacks. Organizations use frameworks like NIST and ISO 27001 to structure their security posture."
+  },
+  {
+    "id": "DOC010",
+    "title": "Data Science Workflow and Tools",
+    "content": "Data science is an interdisciplinary field combining statistics programming and domain knowledge to extract insights from data. A typical workflow involves data collection cleaning exploratory analysis feature engineering model building and deployment. Essential tools include Jupyter Notebooks Pandas Matplotlib Seaborn scikit-learn and SQL. Data scientists communicate findings through visualizations and reports."
+  },
+  {
+    "id": "DOC011",
+    "title": "Recommender Systems in E-Commerce",
+    "content": "Recommender systems suggest products movies or content to users based on their past behavior and preferences. Collaborative filtering finds users with similar tastes while content-based filtering recommends items similar to what the user has liked before. Hybrid models combine both approaches. E-commerce giants like Amazon and Netflix rely heavily on recommender systems to personalize the user experience."
+  },
+  {
+    "id": "DOC012",
+    "title": "Computer Vision and Image Recognition",
+    "content": "Computer vision enables machines to interpret and understand visual information from images and videos. Convolutional Neural Networks are the backbone of modern computer vision systems. Applications include object detection facial recognition medical image analysis autonomous vehicles and augmented reality. Popular datasets like ImageNet and frameworks like OpenCV and YOLO have accelerated advances in the field."
+  },
+  {
+    "id": "DOC013",
+    "title": "Blockchain Technology and Cryptocurrency",
+    "content": "Blockchain is a distributed ledger technology that records transactions across a network of computers in a tamper-resistant way. Each block contains a cryptographic hash of the previous block forming a chain. Bitcoin and Ethereum are the most prominent cryptocurrencies built on blockchain. Smart contracts on Ethereum enable self-executing code for decentralized finance NFTs and supply chain management."
+  },
+  {
+    "id": "DOC014",
+    "title": "Operating Systems and Process Management",
+    "content": "An operating system manages hardware resources and provides services for computer programs. Core responsibilities include process scheduling memory management file systems device drivers and security. Popular operating systems include Linux Windows and macOS. Kernel design choices such as monolithic kernels versus microkernels affect performance security and maintainability of the system."
+  },
+  {
+    "id": "DOC015",
+    "title": "Software Engineering Best Practices",
+    "content": "Software engineering applies systematic principles to the design development testing and maintenance of software. Key practices include version control with Git agile development methodologies code reviews unit testing and continuous integration. Design patterns like MVC SOLID principles and clean code guidelines help teams build scalable and maintainable software systems."
+  },
+  {
+    "id": "DOC016",
+    "title": "Vector Space Model Search Engine",
+    "content": "The Vector Space Model VSM is an information retrieval technique that represents documents and queries as vectors in a high dimensional space. This project implements a search engine using TF-IDF term weighting and cosine similarity to rank documents based on relevance to a user query. The system was built using Python and scikit-learn library. TF measures how frequently a term appears in a document while IDF penalises common words that appear across all documents. Cosine similarity measures the angle between the query vector and document vectors to determine relevance score. The search engine successfully retrieves and ranks relevant documents from a corpus of technology related documents."
+  },
+  {
+    "id": "DOC017",
+    "title": "Automated Road Surface Damage Detection using Computer Vision",
+    "content": "Road surface damage detection is a critical task for infrastructure maintenance and road safety management. This project uses computer vision and deep learning techniques to automatically detect and classify road surface damage such as cracks potholes and surface deformation from images. Convolutional Neural Networks CNN were trained on road surface images to identify different types of damage with high accuracy. The model uses image preprocessing techniques including resizing normalization and data augmentation to improve performance. Risk classification was implemented to categorize damage severity into low medium and high risk levels helping authorities prioritize road repairs and maintenance efficiently."
+  },
+  {
+    "id": "DOC018",
+    "title": "Risk Classification Model using Computer Vision",
+    "content": "Risk classification using computer vision involves analyzing visual data to automatically assess and categorize risk levels in real world scenarios. This project developed a risk classification model that processes images of road surface conditions and assigns risk categories based on the severity of detected damage. The model was trained using labeled datasets with convolutional neural network architecture to extract visual features from images. Transfer learning techniques were applied using pretrained models to improve accuracy with limited training data. The output risk categories help decision makers prioritize maintenance work reduce accidents and allocate resources more effectively for road infrastructure management."
+  },
+  {
+    "id": "DOC019",
+    "title": "Lip Reading Model using Deep Learning",
+    "content": "Lip reading is the technique of understanding speech by visually interpreting the movements of the lips tongue and face without relying on audio input. This project builds a lip reading model using deep learning that can recognize spoken words and phrases from video frames of a speakers mouth. Convolutional Neural Networks extract spatial features from each video frame while recurrent neural networks or LSTM layers capture the temporal sequence of lip movements over time. The model was trained on video datasets of speakers pronouncing words in controlled conditions. Applications include assistive technology for hearing impaired individuals silent speech interfaces and surveillance systems where audio is unavailable."
+  }
+]
